@@ -1,0 +1,17 @@
+{
+    "id": "dev-001",
+    "name": "Yash Verma",
+    "title": "Full-Stack Sorcerer",
+    "photo": "https://drive.google.com/open?id=1DJTWfAnBBPP_Resl1rgDDO0z_AVQDkrK",
+    "contribution": "I challenged myself to complete 30 Days of Solidity, and went beyond just writing code I created 30+ high-quality threads, each packed with visuals, videos, examples, and deep dives into smart contracts. Every post was crafted to not only teach but spark curiosity. It wasn’t just about learning Solidity it was about making blockchain education engaging, beautiful, and accessible.",
+    "funFact": "Once turned a wallet’s transaction history into a comic book, just for fun.",
+    "impactNumber": "Built and shipped 2 full-stack projects from scratch each one a reflection of real-world problems, technical depth, and end-to-end execution.",
+    "quote": "Web3 doesn’t need more hype, it needs more builders who care.",
+    "currentFocus": "Learning Rust to dive into open-source smart contracts and level up my blockchain engineering game",
+    "devScore": 628,
+    "socialLinks": {
+      "twitter": "https://x.com/raymax0x",
+      "linkedin": "https://www.linkedin.com/in/raymax0x/"
+    },
+    "featuredDate": "2025-08-01"
+  }
